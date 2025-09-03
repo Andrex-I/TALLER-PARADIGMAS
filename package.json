@@ -1,0 +1,20 @@
+{
+  "name": "taller-paradigmas",
+  "version": "1.0.0",
+  "description": "taller programacion de paradigmas",
+  "main": "src/01-estudiantes.js",
+  "scripts": {
+    "punto1":"node ejercisio1_estudiantes.js",
+    "punto2": "node ejercicio2_calculadora.js",
+    "punto3": "node ejercicio3_validar.js",
+    "punto4": "node ejercisio4_filtros.js",
+    "punto5": "node ejercicio5.js"
+  },
+  "keywords": [
+    "javascript",
+    "paradigmas",
+    "programacion"
+  ],
+  "author": "",
+  "license": "ISC"
+}
